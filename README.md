@@ -1,0 +1,2 @@
+# FinalFantasyXI-MagicList
+FFXIには青魔やからくりの魔法やアタッチメントの保存ができない。だったら、pythonでリスト保存をしてしまえばいいじゃない。(AngitravityのGeminiに頼りました)
